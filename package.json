@@ -1,0 +1,25 @@
+{
+  "name": "playwright-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test",
+    "WebTestCases": "npx playwright test --grep @web  --reporter=list,allure-playwright",
+    "WebAllureReport": "npx allure generate ./allure-results --clean -o ./allure-report && npx allure open ./allure-report",
+    "TestCasesFromConfig2": "npx playwright test tests/POwithFixtureData.spec.js --config=playwright.configCopy1.js",
+    "TestCasesFromConfig2onebrower": "npx playwright test tests/POwithFixtureData.spec.js --config=playwright.configCopy1.js --project=chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.6.2",
+    "allure-playwright": "^3.16.0"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
